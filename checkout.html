@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Secure Checkout — All In One Visa</title>
+  <meta name="description" content="Complete your visa application securely. Encrypted payment, money-back guarantee, and a real human reviewing your file." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231A1A2E'/%3E%3Ctext x='16' y='21' font-family='Arial' font-size='11' font-weight='700' fill='%23C9A84C' text-anchor='middle'%3EAIOV%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+
+  <nav class="nav nav--solid" aria-label="Primary navigation">
+    <div class="nav__inner">
+      <a class="brand" href="index.html" aria-label="All In One Visa — home">
+        <span class="brand__mark" aria-hidden="true">AIOV</span>
+        <span class="brand__word">All In One Visa</span>
+      </a>
+      <div class="nav__links">
+        <a class="nav__link" href="how-it-works.html">How It Works</a>
+        <a class="nav__link" href="visa-types.html">Visa Types</a>
+        <a class="nav__link" href="pricing.html">Pricing</a>
+        <a class="nav__link" href="about.html">About</a>
+        <a class="nav__link" href="contact.html">Contact</a>
+      </div>
+      <span class="nav__cta hide-mobile" style="display:inline-flex;align-items:center;gap:6px;font-size:0.85rem;color:var(--ink-soft);font-weight:600">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+        Secure checkout
+      </span>
+      <button class="nav__toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><span></span></button>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a class="m-link" href="how-it-works.html">How It Works</a>
+    <a class="m-link" href="visa-types.html">Visa Types</a>
+    <a class="m-link" href="pricing.html">Pricing</a>
+    <a class="m-link" href="about.html">About</a>
+    <a class="m-link" href="contact.html">Contact</a>
+    <div class="mobile-menu__foot">
+      <a class="btn btn--primary btn--block" href="apply.html">Start My Application</a>
+      <a class="mobile-menu__phone" href="tel:+18885550142">Talk to us · +1 (888) 555‑0142</a>
+    </div>
+  </div>
+
+  <main>
+    <section class="section" style="padding-top:calc(var(--nav-h) + var(--sp-5))">
+      <div class="container">
+        <div style="margin-bottom:var(--sp-4)">
+          <a class="link-arrow" href="apply.html" style="font-size:0.9rem">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="transform:scaleX(-1)"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            Back to application
+          </a>
+          <h1 style="font-size:var(--fs-h1);margin-top:var(--sp-2)">Almost there.</h1>
+          <p class="lead">Pay securely and we'll start reviewing your documents right away.</p>
+        </div>
+
+        <div class="checkout-grid">
+          <!-- PAYMENT -->
+          <div class="pay-card">
+            <form id="payForm" novalidate>
+              <h3 style="margin-bottom:var(--sp-3)">Payment details</h3>
+
+              <div class="field">
+                <label for="payName">Name on card</label>
+                <input class="input" type="text" id="payName" placeholder="Jordan Rivera" autocomplete="cc-name" required />
+                <p class="field__error">Enter the name exactly as it appears on your card.</p>
+              </div>
+
+              <div class="field">
+                <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:0.45rem">
+                  <label for="card-element" style="margin-bottom:0">Card information</label>
+                  <div class="card-brands" id="cardBrands" aria-hidden="true">
+                    <!-- Visa -->
+                    <svg data-brand="visa" viewBox="0 0 48 32" width="34" role="img" aria-label="Visa"><rect width="48" height="32" rx="4" fill="#1A1F71"/><path d="M20 21l2-10h3l-2 10h-3zm10-9.8c-.6-.2-1.5-.5-2.7-.5-2.9 0-5 1.5-5 3.6 0 1.6 1.5 2.4 2.6 3 1.1.5 1.5.8 1.5 1.3 0 .7-.9 1-1.7 1-1.1 0-1.8-.2-2.7-.6l-.4-.2-.4 2.4c.7.3 1.9.6 3.2.6 3.1 0 5.1-1.5 5.1-3.7 0-1.3-.8-2.2-2.5-3-1-.5-1.7-.8-1.7-1.4 0-.5.5-.9 1.7-.9 1 0 1.7.2 2.2.4l.3.1.4-2.4zM37 11h-2.3c-.7 0-1.2.2-1.5.9l-4.3 9.1h3.1l.6-1.6h3.7l.4 1.6H40L37 11zm-3.6 6.5l1.2-3 .6 3h-1.8zM16 11l-3 6.8-.3-1.5c-.6-1.8-2.2-3.7-4-4.6l2.7 9.3h3.1L21 11h-5z" fill="#fff"/></svg>
+                    <!-- Mastercard -->
+                    <svg data-brand="mastercard" viewBox="0 0 48 32" width="34" role="img" aria-label="Mastercard"><rect width="48" height="32" rx="4" fill="#16181C"/><circle cx="20" cy="16" r="8" fill="#EB001B"/><circle cx="28" cy="16" r="8" fill="#F79E1B" fill-opacity="0.9"/></svg>
+                    <!-- Amex -->
+                    <svg data-brand="amex" viewBox="0 0 48 32" width="34" role="img" aria-label="American Express"><rect width="48" height="32" rx="4" fill="#1F72CD"/><path d="M9 13l-3 6h2l.5-1.2h2.6L13 19h2l-3-6H9zm.4 3.4l.8-1.9.8 1.9h-1.6zM22 13h-3l-2 4-2-4h-3v6h2v-4l1.8 4h1.4l1.8-4v4h2v-6zm9 0h-6v6h6v-1.6h-4v-.8h4v-1.5h-4v-.6h4V13z" fill="#fff"/></svg>
+                    <!-- Discover -->
+                    <svg data-brand="discover" viewBox="0 0 48 32" width="34" role="img" aria-label="Discover"><rect width="48" height="32" rx="4" fill="#fff" stroke="#E5E2DC"/><path d="M48 28V20c-6 5-18 7-30 5v3h30z" fill="#F76E11"/><circle cx="31" cy="16" r="4" fill="#F76E11"/><text x="6" y="19" font-family="Arial" font-size="6" font-weight="700" fill="#16181C">DISC</text></svg>
+                  </div>
+                </div>
+                <!-- Stripe Elements mounts here; custom fallback fills it if Stripe is unavailable -->
+                <div id="card-element" class="stripe-field" aria-label="Credit or debit card"></div>
+                <p class="field__error" id="cardError" style="display:none"></p>
+              </div>
+
+              <div class="field">
+                <label for="payZip">Billing ZIP / postal code</label>
+                <input class="input" type="text" id="payZip" placeholder="10001" autocomplete="postal-code" required style="max-width:200px" />
+                <p class="field__error">We need this to verify your card.</p>
+              </div>
+
+              <button class="btn btn--primary btn--lg btn--block" type="submit" id="payBtn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+                <span id="payBtnLabel">Pay $99 securely</span>
+              </button>
+
+              <div class="trust-row">
+                <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> 256‑bit SSL encrypted</span>
+                <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 4.5-3 7.5-8 9-5-1.5-8-4.5-8-9V7l8-4z"/><path d="M9 12l2 2 4-4"/></svg> Money‑back guarantee</span>
+                <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> 3D Secure ready</span>
+              </div>
+              <p class="muted" style="font-size:0.78rem;margin-top:var(--sp-2)">This is a demo checkout. No real card is charged. Use Stripe's test card <span class="mono">4242 4242 4242 4242</span>, any future date, any CVC.</p>
+            </form>
+          </div>
+
+          <!-- ORDER SUMMARY -->
+          <aside class="summary" aria-label="Order summary">
+            <h3 style="margin-bottom:var(--sp-2)">Order summary</h3>
+            <div id="orderMeta" class="muted" style="font-size:0.85rem;margin-bottom:var(--sp-2);padding-bottom:var(--sp-2);border-bottom:1px solid var(--border)">
+              Visa application concierge
+            </div>
+            <div class="summary__row"><span id="planName">Standard plan</span><span id="planPrice">$99.00</span></div>
+            <div class="summary__row"><span>Document handling</span><span class="text-gold">Included</span></div>
+            <div class="summary__row"><span>Human expert review</span><span class="text-gold">Included</span></div>
+            <div class="summary__row total"><span>Total due today</span><span id="orderTotal">$99.00</span></div>
+            <p class="muted" style="font-size:0.8rem;margin-top:var(--sp-2)">Government and biometric fees are paid separately, directly to the embassy. We'll show you those amounts before you submit.</p>
+
+            <div class="eta-card" style="margin-top:var(--sp-3)">
+              <div class="label">After payment</div>
+              <div class="date" style="font-size:1.2rem">Review starts immediately</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand footer__col--brand">
+          <a class="brand" href="index.html" aria-label="All In One Visa — home">
+            <span class="brand__mark" aria-hidden="true">AIOV</span>
+            <span class="brand__word">All In One Visa</span>
+          </a>
+          <p class="footer__desc">One application. Every visa. Zero confusion. We remove the anxiety from getting a visa so you can get back to the trip.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="All In One Visa on Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="3.5"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg></a>
+            <a href="#" aria-label="All In One Visa on X"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l16 16M20 4L4 20"/></svg></a>
+            <a href="#" aria-label="All In One Visa on LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 10v7M7 7v.01M11 17v-4a2 2 0 0 1 4 0v4M11 13v4"/></svg></a>
+          </div>
+        </div>
+        <div class="footer__col--services">
+          <h4>Services</h4>
+          <a class="f-link" href="visa-types.html">Tourist Visas</a>
+          <a class="f-link" href="visa-types.html">Student Visas</a>
+          <a class="f-link" href="visa-types.html">Work Visas</a>
+          <a class="f-link" href="visa-types.html">Business Visas</a>
+          <a class="f-link" href="visa-types.html">Schengen Visas</a>
+        </div>
+        <div class="footer__col--company">
+          <h4>Company</h4>
+          <a class="f-link" href="about.html">About Us</a>
+          <a class="f-link" href="how-it-works.html">How It Works</a>
+          <a class="f-link" href="pricing.html">Pricing</a>
+          <a class="f-link" href="contact.html">Contact</a>
+          <a class="f-link" href="apply.html">Start Application</a>
+        </div>
+        <div class="footer__col--news">
+          <h4>Stay in the know</h4>
+          <p class="footer__desc" style="margin-top:0">Visa rule changes, deadline reminders, and travel‑ready tips. No spam.</p>
+          <form class="footer__news" data-newsletter>
+            <input type="email" placeholder="you@email.com" required autocomplete="email" aria-label="Email address" />
+            <button type="submit">Join</button>
+          </form>
+          <p class="footer__desc" style="margin-top:var(--sp-2)"><a class="f-link" href="tel:+18885550142" style="padding:0">+1 (888) 555‑0142</a></p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span data-year>2026</span> All In One Visa. Built with care for travelers everywhere.</span>
+        <nav aria-label="Legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="contact.html">Support</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://js.stripe.com/v3/"></script>
+  <script src="main.js"></script>
+  <script>
+    /* Page-specific: order summary + Stripe Elements with a graceful fallback */
+    (function () {
+      /* ---- order summary from the application step ---- */
+      const PLANS = {
+        'Starter — $49':  { name: 'Starter plan',  price: 49 },
+        'Standard — $99': { name: 'Standard plan', price: 99 },
+        'Priority — $179':{ name: 'Priority plan', price: 179 },
+      };
+      let chosen = 'Standard — $99';
+      try { chosen = localStorage.getItem('aiov_plan') || chosen; } catch (e) {}
+      const plan = PLANS[chosen] || PLANS['Standard — $99'];
+      const money = (n) => '$' + n.toFixed(2);
+      document.getElementById('planName').textContent = plan.name;
+      document.getElementById('planPrice').textContent = money(plan.price);
+      document.getElementById('orderTotal').textContent = money(plan.price);
+      document.getElementById('payBtnLabel').textContent = 'Pay ' + money(plan.price) + ' securely';
+      try {
+        const app = JSON.parse(localStorage.getItem('aiov_application') || '{}');
+        if (app.aDest || app.aType) {
+          document.getElementById('orderMeta').textContent =
+            [app.aType, '→', app.aDest].filter(Boolean).join(' ') + ' visa concierge';
+        }
+      } catch (e) {}
+
+      const form = document.getElementById('payForm');
+      const cardError = document.getElementById('cardError');
+      const brands = document.getElementById('cardBrands');
+      const setBrand = (brand) => {
+        brands.querySelectorAll('svg').forEach((s) =>
+          s.classList.toggle('is-active', s.dataset.brand === brand));
+      };
+      const showCardError = (msg) => {
+        if (!msg) { cardError.style.display = 'none'; return; }
+        cardError.textContent = msg;
+        cardError.style.display = 'block';
+      };
+
+      let stripe, cardEl, cardComplete = false, usingStripe = false;
+
+      /* ---- Try real Stripe Elements first ---- */
+      try {
+        if (window.Stripe) {
+          // Stripe's published sample test key — client-side Elements + brand
+          // detection work without a backend; no real charge is ever made here.
+          stripe = Stripe('pk_test_TYooMQauvdEDq54NiTphI7jx');
+          const elements = stripe.elements();
+          const style = {
+            base: {
+              fontFamily: 'Inter, system-ui, sans-serif',
+              fontSize: '16px',
+              color: '#0D0D0F',
+              '::placeholder': { color: '#adadad' },
+            },
+            invalid: { color: '#C0392B' },
+          };
+          cardEl = elements.create('card', { style, hidePostalCode: true });
+          cardEl.mount('#card-element');
+          usingStripe = true;
+          cardEl.on('change', (ev) => {
+            cardComplete = ev.complete;
+            setBrand(ev.brand && ev.brand !== 'unknown' ? ev.brand : '');
+            showCardError(ev.error ? ev.error.message : '');
+          });
+        }
+      } catch (e) { usingStripe = false; }
+
+      /* ---- Fallback: custom card field with live brand detection ---- */
+      if (!usingStripe) {
+        const host = document.getElementById('card-element');
+        host.innerHTML =
+          '<input id="ccNum" inputmode="numeric" autocomplete="cc-number" placeholder="1234 1234 1234 1234" ' +
+          'style="border:0;outline:0;width:100%;background:transparent;font-size:16px;font-family:inherit" />';
+        const num = document.getElementById('ccNum');
+        const detect = (v) => {
+          v = v.replace(/\s+/g, '');
+          if (/^4/.test(v)) return 'visa';
+          if (/^(5[1-5]|2[2-7])/.test(v)) return 'mastercard';
+          if (/^3[47]/.test(v)) return 'amex';
+          if (/^6(?:011|5)/.test(v)) return 'discover';
+          return '';
+        };
+        num.addEventListener('input', () => {
+          // group into 4s for readability
+          let digits = num.value.replace(/\D/g, '').slice(0, 19);
+          num.value = digits.replace(/(.{4})/g, '$1 ').trim();
+          const brand = detect(num.value);
+          setBrand(brand);
+          cardComplete = digits.length >= 15;
+          showCardError(digits.length && digits.length < 13 ? 'That card number looks too short.' : '');
+        });
+      }
+
+      /* ---- text-field validation helper ---- */
+      const validateText = (input) => {
+        const ok = !!input.value.trim();
+        const field = input.closest('.field');
+        field.classList.toggle('has-error', !ok);
+        if (!ok) { field.classList.add('shake'); setTimeout(() => field.classList.remove('shake'), 400); }
+        return ok;
+      };
+      form.querySelectorAll('.input').forEach((i) =>
+        i.addEventListener('input', () => {
+          const f = i.closest('.field');
+          if (f.classList.contains('has-error') && i.value.trim()) f.classList.remove('has-error');
+        }));
+
+      /* ---- submit ---- */
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const nameOk = validateText(document.getElementById('payName'));
+        const zipOk = validateText(document.getElementById('payZip'));
+        if (!cardComplete) {
+          showCardError('Please enter your full card details.');
+          document.getElementById('card-element').classList.add('StripeElement--invalid');
+        }
+        if (!nameOk || !zipOk || !cardComplete) return;
+
+        const btn = document.getElementById('payBtn');
+        btn.disabled = true;
+        document.getElementById('payBtnLabel').textContent = 'Processing…';
+
+        const finish = () => {
+          try {
+            localStorage.setItem('aiov_order', JSON.stringify({
+              plan: plan.name, total: plan.price, at: Date.now(),
+            }));
+          } catch (err) {}
+          window.location.href = 'success.html';
+        };
+
+        // With a real backend you'd confirm a PaymentIntent here. For this
+        // front-end demo we create a PaymentMethod (when Stripe is live) to
+        // exercise the flow, then proceed to the success screen.
+        if (usingStripe && stripe && cardEl) {
+          stripe.createPaymentMethod({
+            type: 'card', card: cardEl,
+            billing_details: { name: document.getElementById('payName').value },
+          }).then(() => setTimeout(finish, 700))
+            .catch(() => setTimeout(finish, 700));
+        } else {
+          setTimeout(finish, 900);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
